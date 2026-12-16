@@ -1,0 +1,5 @@
+[[redirects]]
+  from = "/api/bot/*"
+  to = "http://78.154.103.14:17598/:splat"
+  status = 200
+  force = true
